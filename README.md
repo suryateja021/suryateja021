@@ -57,6 +57,13 @@ I also work with Unreal Engine for 3D and real-time visual projects.
 
 ---
 
+## GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://streak-stats.demolab.com?user=suryateja021&theme=radical&hide_border=true" />
+</p>
+
+---
 ## Connect With Me
 
 <p align="center">
